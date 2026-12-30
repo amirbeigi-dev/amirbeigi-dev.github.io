@@ -45,9 +45,9 @@ Dark
 تیره
 Koyu
 
-The drawing runs 50 times slower than the measured times.
-این تصویر 50 برابر کندتر از سرعت واقعی پخش می‌شود.
-Bu çizim, ölçülen sürelerden 50 kat yavaş oynatılıyor.
+The drawing shows the idea, not measured times.
+این تصویر فقط ایده را نشان می‌دهد، نه زمان واقعی را.
+Bu çizim fikri gösterir, ölçülen süreleri değil.
 
 Semesters with GPA above 3.0
 ترم‌های با معدل بالای ۳
@@ -81,13 +81,13 @@ Search documents
 جستجو در اسناد
 Belgelerde ara
 
-Every letter at once, 16.4 ms
-همه حرف‌ها یک‌جا، ۱۶٫۴ میلی‌ثانیه
-Tüm harfler aynı anda, 16,4 ms
+Every letter at once
+همه حرف‌ها یک‌جا
+Tüm harfler aynı anda
 
-One piece after another, 63.0 ms
-تکه‌تکه و پشت سر هم، ۶۳٫۰ میلی‌ثانیه
-Parça parça, sırayla, 63,0 ms
+One piece after another
+تکه‌تکه و پشت سر هم
+Parça parça, sırayla
 
 Walking
 راه رفتن
@@ -241,18 +241,6 @@ Each case study covers the problem, my part, the results and what did not work.
 در صفحه هر پروژه نوشته‌ام مسئله چه بود، چه کاری کردم، به چه نتیجه‌ای رسیدم و چه چیزی جواب نداد.
 Her incelemede problem, benim payım, sonuçlar ve işe yaramayan noktalar var.
 
-Time per image
-زمان هر تصویر
-Görüntü başına süre
-
-16.4 ms
-16.4 میلی‌ثانیه
-16,4 ms
-
-63.0 ms
-63.0 میلی‌ثانیه
-63,0 ms
-
 Character errors
 Character error
 Karakter hatası
@@ -269,13 +257,9 @@ Keeps TrOCR’s image encoder but replaces its step-by-step decoder, so a full l
 Image encoder مدل TrOCR را نگه داشتم و به‌جای decoder مرحله‌به‌مرحله‌اش، ساختاری گذاشتم که کل خط را یک‌جا می‌خواند.
 TrOCR’ın görüntü kodlayıcısını korur, adım adım çalışan kod çözücüsünü değiştirir. Böylece bütün satır tek geçişte okunur.
 
-3.8×
-3.8 برابر
-3,8 kat
-
-faster than TrOCR
-سریع‌تر از TrOCR
-TrOCR’dan hızlı
+character errors, against 4.72% for TrOCR
+character error، در برابر 4.72% در TrOCR
+karakter hatası, TrOCR’da %4,72
 
 Less than half
 کمتر از نصف
@@ -425,9 +409,9 @@ Rating recommender
 Rating Recommender
 Puan tahmin sistemi
 
-Predicts how a user would rate an item from the ratings of similar users, using only the C++ standard library. I worked on the main data structures and reading the input. On MovieLens it beat the strongest simple baseline by about 1.5%.
-از روی امتیاز کاربران مشابه حدس می‌زند یک نفر به چیزی چه امتیازی می‌دهد و فقط با کتابخانه استاندارد C++ نوشته شده است. من روی data structureهای اصلی و خواندن ورودی کار کردم. روی MovieLens حدود 1.5% بهتر از قوی‌ترین baseline ساده بود.
-Bir kullanıcının vereceği puanı benzer kullanıcıların puanlarından tahmin eder ve yalnızca C++ standart kütüphanesini kullanır. Ben ana veri yapıları ve girdinin okunması üzerinde çalıştım. MovieLens verisinde en güçlü basit yöntemden yaklaşık %1,5 daha iyi sonuç verdi.
+Predicts how a user would rate an item from the ratings of similar users, using only the C++ standard library. I worked on the main data structures and reading the input.
+از روی امتیاز کاربران مشابه حدس می‌زند یک نفر به چیزی چه امتیازی می‌دهد و فقط با کتابخانه استاندارد C++ نوشته شده است. من روی data structureهای اصلی و خواندن ورودی کار کردم.
+Bir kullanıcının vereceği puanı benzer kullanıcıların puanlarından tahmin eder ve yalnızca C++ standart kütüphanesini kullanır. Ben ana veri yapıları ve girdinin okunması üzerinde çalıştım.
 
 Group coursework. C++
 پروژه گروهی درسی. C++
@@ -697,9 +681,9 @@ Next: NAT-HTR
 بعدی: NAT-HTR
 Sıradaki: NAT-HTR
 
-How much accuracy does it cost to make handwriting recognition fast?
-سریع کردن Handwriting Recognition چقدر از دقت کم می‌کند؟
-El yazısı tanımayı hızlandırmak ne kadar doğruluğa mal olur?
+How much accuracy does it cost to read a whole line in one pass?
+خواندن یک‌جای کل خط چقدر از دقت کم می‌کند؟
+Bütün satırı tek seferde okumak ne kadar doğruluğa mal olur?
 
 Individual project for a deep learning course, May to June 2026.
 پروژه فردی درس Deep Learning، مه تا ژوئن 2026.
@@ -785,13 +769,17 @@ One CTC head
 یک CTC head
 Tek CTC çıkışı
 
-IAM test set, 2,915 lines, greedy decoding for NAT-HTR. Times measured on an NVIDIA L4 GPU over 200 images in batches of four. The baseline was not timed the same way.
-IAM test set با 2,915 خط و greedy decoding برای NAT-HTR. زمان‌ها روی NVIDIA L4 با 200 تصویر و batch چهارتایی اندازه گرفته شده‌اند. زمان baseline به این روش اندازه گرفته نشده است.
-IAM test kümesi, 2.915 satır, NAT-HTR için açgözlü kod çözme. Süreler NVIDIA L4 GPU üzerinde, dörderli gruplar hâlinde 200 görüntüyle ölçüldü. Temel modelin süresi aynı şekilde ölçülmedi.
+IAM test set, 2,915 lines, greedy decoding for NAT-HTR.
+IAM test set با 2,915 خط و greedy decoding برای NAT-HTR.
+IAM test kümesi, 2.915 satır, NAT-HTR için açgözlü kod çözme.
 
-The speed gain is real and so is its price. TrOCR makes about half as many word errors.
-سرعت واقعاً بیشتر شده، ولی بهایش را هم داده‌ایم: word error در TrOCR تقریباً نصف این مدل است.
-Hız kazancı gerçek, bedeli de öyle: TrOCR yaklaşık yarısı kadar kelime hatası yapıyor.
+Reading in one pass has a price: TrOCR makes about half as many word errors.
+یک‌جا خواندن بها دارد: word error در TrOCR تقریباً نصف این مدل است.
+Tek seferde okumanın bir bedeli var: TrOCR yaklaşık yarısı kadar kelime hatası yapıyor.
+
+I timed both models, but not with equal settings, so I give no speed figure here.
+زمان هر دو مدل را اندازه گرفتم، ولی تنظیماتشان یکسان نبود. برای همین اینجا عددی برای سرعت نمی‌نویسم.
+İki modelin süresini de ölçtüm, ancak ayarlar eşit değildi. Bu yüzden burada hız rakamı vermiyorum.
 
 What did not work
 چه چیزی جواب نداد
