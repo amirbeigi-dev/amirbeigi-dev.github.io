@@ -253,9 +253,9 @@ Handwriting recognition. Individual project, 2026
 Handwriting Recognition. پروژه فردی، 2026
 El yazısı tanıma. Bireysel proje, 2026
 
-Keeps TrOCR’s image encoder but replaces its step-by-step decoder, so a full line of handwriting is read in one pass.
-Image encoder مدل TrOCR را نگه داشتم و به‌جای decoder مرحله‌به‌مرحله‌اش، ساختاری گذاشتم که کل خط را یک‌جا می‌خواند.
-TrOCR’ın görüntü kodlayıcısını korur, adım adım çalışan kod çözücüsünü değiştirir. Böylece bütün satır tek geçişte okunur.
+Designed for fast handwriting recognition. It keeps TrOCR’s image encoder but replaces the step-by-step decoder, so a full line is read in one pass.
+برای Handwriting Recognition سریع طراحی شده است. Image encoder مدل TrOCR را نگه داشتم و به‌جای decoder مرحله‌به‌مرحله‌اش، ساختاری گذاشتم که کل خط را یک‌جا می‌خواند.
+Hızlı el yazısı tanıma için tasarlandı. TrOCR’ın görüntü kodlayıcısını korur, adım adım çalışan kod çözücüsünü değiştirir. Böylece bütün satır tek geçişte okunur.
 
 character errors, against 4.72% for TrOCR
 character error، در برابر 4.72% در TrOCR
@@ -693,9 +693,9 @@ The problem
 مسئله
 Problem
 
-TrOCR is a strong handwriting model, but its decoder writes the text one token at a time, so each line needs many steps. I wanted to know what happens if the same image encoder predicts the whole line at once.
-TrOCR مدل قوی‌ای برای دست‌خط است، ولی decoder آن متن را token به token می‌نویسد و برای هر خط باید قدم‌های زیادی بردارد. می‌خواستم ببینم اگر همان image encoder کل خط را یک‌جا پیش‌بینی کند چه می‌شود.
-TrOCR güçlü bir el yazısı modeli, ama kod çözücüsü metni adım adım yazdığı için her satır çok sayıda adım gerektiriyor. Aynı görüntü kodlayıcısı bütün satırı bir kerede tahmin ederse ne olacağını görmek istedim.
+TrOCR is a strong handwriting model, but its decoder writes the text one token at a time, so each line needs many steps and that takes time. I built NAT-HTR for speed: the same image encoder predicts the whole line at once.
+TrOCR مدل قوی‌ای است، ولی decoder آن متن را token به token می‌نویسد. پس هر خط چندین مرحله لازم دارد و زمان می‌برد. NAT-HTR را برای سرعت ساختم: همان image encoder کل خط را یک‌جا پیش‌بینی می‌کند.
+TrOCR güçlü bir el yazısı modeli, ancak kod çözücüsü metni parça parça yazıyor. Bu yüzden her satır birçok adım gerektiriyor ve zaman alıyor. NAT-HTR’ı hız için geliştirdim: aynı görüntü kodlayıcısı bütün satırı tek seferde tahmin ediyor.
 
 How it works
 روش کار
@@ -777,9 +777,9 @@ Reading in one pass has a price: TrOCR makes about half as many word errors.
 یک‌جا خواندن بها دارد: word error در TrOCR تقریباً نصف این مدل است.
 Tek seferde okumanın bir bedeli var: TrOCR yaklaşık yarısı kadar kelime hatası yapıyor.
 
-I timed both models, but not with equal settings, so I give no speed figure here.
-زمان هر دو مدل را اندازه گرفتم، ولی تنظیماتشان یکسان نبود. برای همین اینجا عددی برای سرعت نمی‌نویسم.
-İki modelin süresini de ölçtüm, ancak ayarlar eşit değildi. Bu yüzden burada hız rakamı vermiyorum.
+NAT-HTR was faster in my timing, but the two models did not run with equal settings. I will add a figure after a fair test.
+در اندازه‌گیری من NAT-HTR سریع‌تر بود، ولی تنظیمات دو مدل یکسان نبود. عدد سرعت را بعد از یک تست منصفانه اضافه می‌کنم.
+Ölçümümde NAT-HTR daha hızlıydı, ancak iki model eşit ayarlarla çalışmadı. Hız rakamını adil bir testten sonra ekleyeceğim.
 
 What did not work
 چه چیزی جواب نداد
