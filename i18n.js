@@ -149,13 +149,13 @@ View projects
 دیدن پروژه‌ها
 Projeleri gör
 
-I’m drawn to the point where a model stops being an experiment and becomes something people can use.
-چیزی که برایم جذاب است، لحظه‌ای است که مدل دیگر فقط یک آزمایش نیست و آدم‌ها واقعاً از آن استفاده می‌کنند.
-Beni en çok, bir modelin deney olmaktan çıkıp insanların kullanabildiği bir şeye dönüştüğü nokta çekiyor.
+I’m an AI engineering student who likes turning models into products people can use.
+دانشجوی مهندسی هوش مصنوعی هستم و دوست دارم از مدل‌ها محصولی بسازم که به درد آدم‌ها بخورد.
+Modelleri insanların kullanabileceği ürünlere dönüştürmeyi seven bir yapay zekâ mühendisliği öğrencisiyim.
 
-In Voice Action, that meant understanding a spoken command well enough to act on someone’s files. In my capstone, it means helping an assistant search only when searching is likely to help, because AI tools often spend time and energy on work that adds nothing.
-در Voice Action این یعنی دستور صوتی آن‌قدر درست فهمیده شود که بشود با خیال راحت به فایل‌های کاربر دست زد. در پروژه Capstone یعنی دستیار فقط وقتی سراغ جستجو برود که احتمالاً به درد می‌خورد، چون ابزارهای AI خیلی وقت‌ها زمان و انرژی را صرف کاری می‌کنند که چیزی اضافه نمی‌کند.
-Voice Action’da bu, söylenen bir komutu kullanıcının dosyaları üzerinde işlem yapabilecek kadar iyi anlamak demekti. Bitirme projemde ise asistanın yalnızca işe yarama ihtimali yüksekken arama yapmasını sağlamak demek, çünkü yapay zekâ araçları çoğu zaman hiçbir şey katmayan işlere zaman ve enerji harcıyor.
+I enjoy the whole path: understanding a problem, designing and training a model, testing it carefully and building it into software. I care about AI that is efficient as well as accurate, because many tools use more time and energy than the task needs. I have worked both on my own and in teams.
+از کل مسیر لذت می‌برم: فهمیدن مسئله، طراحی و training مدل، تست دقیق و رساندن آن به یک نرم‌افزار. برایم مهم است که AI فقط دقیق نباشد و بهینه هم باشد، چون خیلی از ابزارها بیشتر از نیاز کار، زمان و انرژی مصرف می‌کنند. هم تنهایی کار کرده‌ام و هم در تیم.
+Sürecin tamamını seviyorum: problemi anlamak, modeli tasarlayıp eğitmek, dikkatle test etmek ve yazılıma dönüştürmek. Yapay zekânın doğru olduğu kadar verimli olmasını da önemsiyorum, çünkü birçok araç işin gerektirdiğinden fazla zaman ve enerji harcıyor. Hem bireysel olarak hem de ekiplerle çalıştım.
 
 Certified by Anthropic in December 2026, valid until December 2027.
 صادرشده توسط Anthropic در دسامبر 2026، معتبر تا دسامبر 2027.
