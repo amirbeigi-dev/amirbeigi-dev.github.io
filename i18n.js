@@ -261,13 +261,13 @@ character errors, against 4.72% for TrOCR
 character error، در برابر 4.72% در TrOCR
 karakter hatası, TrOCR’da %4,72
 
-Less than half
-کمتر از نصف
-Yarısından az
+About 1.5×
+حدود 1.5 برابر
+Yaklaşık 1,5 kat
 
-the errors of a simple baseline
-خطای یک baseline ساده
-basit bir temel modelin hatasının
+faster than TrOCR with its cache on, 2.9× with it off
+سریع‌تر از TrOCR با cache روشن، و 2.9 برابر با cache خاموش
+TrOCR’dan hızlı (önbellek açık), kapalıyken 2,9 kat
 
 Case study
 جزئیات پروژه
@@ -777,9 +777,13 @@ Reading in one pass has a price: TrOCR makes about half as many word errors.
 یک‌جا خواندن بها دارد: word error در TrOCR تقریباً نصف این مدل است.
 Tek seferde okumanın bir bedeli var: TrOCR yaklaşık yarısı kadar kelime hatası yapıyor.
 
-NAT-HTR was faster in my timing, but the two models did not run with equal settings. I will add a figure after a fair test.
-در اندازه‌گیری من NAT-HTR سریع‌تر بود، ولی تنظیمات دو مدل یکسان نبود. عدد سرعت را بعد از یک تست منصفانه اضافه می‌کنم.
-Ölçümümde NAT-HTR daha hızlıydı, ancak iki model eşit ayarlarla çalışmadı. Hız rakamını adil bir testten sonra ekleyeceğim.
+Speed on an NVIDIA Tesla T4, in batches of four: 61 ms per line for NAT-HTR, 91 ms for TrOCR with its decoder cache on and 175 ms with it off.
+سرعت روی NVIDIA Tesla T4 با batch چهارتایی: هر خط در NAT-HTR 61 میلی‌ثانیه، در TrOCR با cache روشن 91 و با cache خاموش 175 میلی‌ثانیه طول کشید.
+NVIDIA Tesla T4 üzerinde, dörderli gruplarla hız: NAT-HTR satır başına 61 ms, TrOCR önbellek açıkken 91 ms, kapalıyken 175 ms.
+
+That makes NAT-HTR about 1.5× faster than TrOCR with the cache on, and 2.9× faster with it off. The first figure is the fair one, because the cache saves TrOCR from repeating work.
+یعنی NAT-HTR با cache روشن حدود 1.5 برابر و با cache خاموش 2.9 برابر سریع‌تر از TrOCR است. عدد اول منصفانه‌تر است، چون cache نمی‌گذارد TrOCR محاسبه‌های تکراری انجام دهد.
+Yani NAT-HTR, TrOCR’dan önbellek açıkken yaklaşık 1,5 kat, kapalıyken 2,9 kat hızlı. Adil olan ilk rakam, çünkü önbellek TrOCR’ın aynı hesapları tekrarlamasını önlüyor.
 
 What did not work
 چه چیزی جواب نداد
